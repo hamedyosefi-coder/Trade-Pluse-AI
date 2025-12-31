@@ -1,0 +1,33 @@
+Privacy Policy for TradePulse AI
+Last Updated: December 31, 2025
+
+This Privacy Policy describes how TradePulse AI ("we", "our", or "the Application") handles your data. We are committed to protecting your privacy.
+
+1. Information Collection and Use
+TradePulse AI does not collect, transmit, or store any personally identifiable information (PII) such as your name, email address, location, or phone number.
+
+2. Local Data Storage
+The Application stores certain data locally on your device to function correctly. This includes:
+
+Watchlist: The list of cryptocurrency symbols you have added.
+
+Trade History: The generated signals and positions you have saved.
+
+Settings: User preferences such as theme (Dark/Light), default timeframe, and chart type.
+
+This data is stored in JSON files (my_watchlist.json, trade_history.json) and system registry (QSettings) strictly on your local machine. We do not have access to this data.
+
+3. Third-Party Services and Internet Access
+The Application requires an internet connection to fetch real-time market data (Candlestick/K-line data).
+
+Binance Public API: We use the public API provided by Binance.com to display market charts and prices.
+
+When the app fetches data, your IP address may be visible to Binance as part of the standard HTTP request, but the Application does not send any personal user data to Binance.
+
+4. No Trading Credentials
+TradePulse AI is an analysis tool only. It does not ask for, store, or transmit any exchange API Keys, Secret Keys, or wallet passwords. It does not execute trades on your behalf.
+
+5. Contact Us
+If you have any questions about this Privacy Policy, please contact us at:
+
+Email: hamed.yosefi@gmail.com
